@@ -1,0 +1,27 @@
+# XcodeGen 설정: `brew install xcodegen && xcodegen` 으로 Aporia.xcodeproj를 만든다.
+name: Aporia
+options:
+  bundleIdPrefix: app.aporia
+  deploymentTarget:
+    iOS: "18.0"
+packages:
+  AporiaKit:
+    path: AporiaKit
+targets:
+  Aporia:
+    type: application
+    platform: iOS
+    sources: [Aporia]
+    dependencies:
+      - package: AporiaKit
+    settings:
+      base:
+        TARGETED_DEVICE_FAMILY: "2"          # iPad 전용
+        SWIFT_VERSION: "6.0"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UISupportsMultipleScenes: YES   # Split View·Stage Manager
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_CFBundleDisplayName: Aporia
+        PRODUCT_BUNDLE_IDENTIFIER: app.aporia.ipad

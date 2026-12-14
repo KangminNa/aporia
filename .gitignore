@@ -1,0 +1,43 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# 비밀값 (예시 파일만 커밋)
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+*.pem
+*.p8
+*.p12
+*.mobileprovision
+
+# server (Node, Cloudflare Workers)
+node_modules/
+.wrangler/
+dist/
+coverage/
+*.log
+npm-debug.log*
+
+# supabase 로컬 실행
+supabase/.temp/
+supabase/.branches/
+
+# iOS (Xcode, SwiftPM). xcodeproj는 xcodegen으로 만든다.
+.build/
+.swiftpm/
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+*.ipa
+*.dSYM.zip
+*.dSYM/
+
+# 에디터
+.vscode/
+.idea/
+*.swp

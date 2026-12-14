@@ -53,3 +53,6 @@ cd ios && xcodegen && open Aporia.xcodeproj
 - [docs/auth.md](docs/auth.md): 사용자의 구독을 어떻게 쓰나 (구독은 확인하지 않는다)
 - [docs/mcp-tools.md](docs/mcp-tools.md): AI가 쓰는 도구 목록
 - [docs/phase0.md](docs/phase0.md): 개발 전에 직접 확인할 것
+
+## 라이선스
+[MIT](LICENSE)
